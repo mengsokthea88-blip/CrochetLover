@@ -1,0 +1,7 @@
+# The site (a static Telegram storefront plus two Netlify Functions) is stored in
+# selling-mini-app.zip. There is no framework or package manager: the build just
+# unpacks the archive, then Netlify publishes the extracted folder and bundles its functions.
+[build]
+  command = "unzip -o -q selling-mini-app.zip"
+  publish = "storefront"
+  functions = "storefront/netlify/functions"
